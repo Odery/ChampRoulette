@@ -53,7 +53,7 @@ jobs:
           args: ' -no-fail -fmt sarif -out sarif-reports/go-results.sarif ./...'
 
       - name: Upload SARIF to GitHub Security
-        uses: github/codeql-action/upload-sarif@a2d9de63c2916881d0621fdb7e65abe32141606d
+        uses: github/codeql-action/upload-sarif@29c712e0b7e56a70523cddd70c2cb49d3e3eb717
         with:
           sarif_file: sarif-reports
 
